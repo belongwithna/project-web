@@ -1,4 +1,4 @@
-# Perpustakaan Kecil
+# Pustaka Lampung
 
 Aplikasi perpustakaan digital berbasis PHP Native dan MySQL. Antarmuka menggunakan Bootstrap 5 / Material Dashboard dengan tema Pixel Comfy.
 
